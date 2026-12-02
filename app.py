@@ -10,7 +10,7 @@ role = st.selectbox("job role",
 key=st.secrets("GROQ_API_KEY")
 client = Groq(api_key=key)
 
-prompt = "generate 10 interview question for the role of" + role
+prompt = "generate 5 interview question for the role of" + role
 
 if st.button("Generate response") :
   response = client.chat.completions.create(
