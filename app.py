@@ -10,12 +10,12 @@ role = st.selectbox("job role",
 key=st.secrets["groqkey"]
 client = Groq(api_key = key)
 
-prompt = "generate 5 interview question for the role of" + role
+prompt = "generate 5 interview questions for the role of" + role
 
 if st.button("Generate response") :
   response = client.chat.completions.create(
     model="openai/gpt-oss-120b",
-    message=[
+    messages=[
       {
          "role": "system",
          "content": "you are a 10 years experienced technical interviewer"
