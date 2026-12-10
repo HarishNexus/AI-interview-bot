@@ -16,7 +16,7 @@ with st.sidebar:
     with st.expander("Tab 2 - Project Description", expanded=False):
         st.write("*Aphrodite_Ai*")
         st.write("This project is an AI-powered interview assistant ""developed using Python, Streamlit and Groq API. ""It generates technical interview questions based ""on the selected job role and difficulty level.")
-key = st.secrets["Groq_API"]
+key = st.secrets["groqkey"]
 client = Groq(api_key = key)
 model_choice = st.radio( "Select AI Model", ["OpenAI GPT-OSS 120B","OpenAI GPT-OSS 20B","Qwen 3.8 27B"])
 model_options = {"OpenAI GPT-OSS 120B": "openai/gpt-oss-120b","OpenAI GPT-OSS 20B": "openai/gpt-oss-20b","Qwen 3.8 27B": "qwen/qwen3.8-27b"}
