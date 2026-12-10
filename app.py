@@ -1,7 +1,7 @@
 import streamlit as st
 from groq import Groq
-st.set_page_config (page_title = "Aphrodite_Ai")
-st.title("Aphrodite_Ai")
+st.set_page_config (page_title = "NEXUS_AI")
+st.title("NEXUS_AI")
 st.caption("created by Harish")
 role = st.selectbox("job role",["python developer","java analyst","full stack developer"])
 difficulty = st.selectbox("Difficulty",["Beginner", "Intermediate", "Advanced"])
@@ -14,7 +14,7 @@ with st.sidebar:
         st.write("*Self Introduction:*")
         st.write("I am a third-year B.Tech Artificial Intelligence ""and Data Science student interested in Python, ""Artificial Intelligence and Machine Learning. ""I enjoy developing innovative projects and ""improving my technical skills.")
     with st.expander("Tab 2 - Project Description", expanded=False):
-        st.write("*Aphrodite_Ai*")
+        st.write("*NEXUS_AI*")
         st.write("This project is an AI-powered interview assistant ""developed using Python, Streamlit and Groq API. ""It generates technical interview questions based ""on the selected job role and difficulty level.")
 key = st.secrets["groqkey"]
 client = Groq(api_key = key)
