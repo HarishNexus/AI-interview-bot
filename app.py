@@ -1,20 +1,6 @@
 import streamlit as st
 from groq import Groq
 st.set_page_config (page_title = "NEXUS_AI")
-import streamlit as st
-
-st.set_page_config(page_title="Aphrodite_Ai")
-
-st.markdown(
-    """
-    <style>
-    .stApp {
-        background-color: #E8F4FD;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True
-)
 st.title("NEXUS_AI")
 st.caption("created by Harish")
 role = st.selectbox("job role",["python developer","java analyst","full stack developer"])
