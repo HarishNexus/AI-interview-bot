@@ -8,7 +8,7 @@ difficulty = st.selectbox("Difficulty",["Beginner", "Intermediate", "Advanced"])
 with st.sidebar:
     st.title("My Portfolio")
     with st.expander("Tab 1 - My Profile", expanded=False):
-        st.write("Name: Vimal Prakash")
+        st.write("Name: Harish")
         st.write("Year: 3rd Year")
         st.write("College: Sethu Institute of Technology")
         st.write("*Self Introduction:*")
